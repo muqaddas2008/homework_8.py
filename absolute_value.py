@@ -1,9 +1,17 @@
-def qollash(f, royxat):
-    natija = []
+import math
 
-    for son in royxat:
-        natija.append(f(son))
+def qollash(ls, f):
+    new = []
+    for i in ls:
+        new.append(f(i))
+    return new
 
-    return natija
+abs # funksiyani nomi
 
-print(qollash(abs, [-2, 3]))    
+abs() # funksiyani ishga tushirish
+
+
+f = abs
+ls = [-2,3]
+print(qollash(ls, f))
+   
